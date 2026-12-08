@@ -10,9 +10,9 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name:
+Name: Bertil Anto I
 
-Register Number:
+Register Number: URK24CS1002
 
 \## Git Operations
 
